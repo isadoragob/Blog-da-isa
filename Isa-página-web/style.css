@@ -1,0 +1,194 @@
+/* ==========================================
+   1. CONFIGURAÇÕES GERAIS E RESETS
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   2. CABEÇALHO (HEADER)
+   ========================================== */
+header {
+    background-color: #006400; /* Verde bandeira */
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ffcc00; /* Amarelo ouro */
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ==========================================
+   3. MENU DE NAVEGAÇÃO (NAV)
+   ========================================== */
+nav {
+    background-color: #111111;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav a {
+    display: inline-block;
+    color: #ffffff;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ffcc00;
+    color: #111111;
+}
+
+/* ==========================================
+   4. ESTRUTURA DO CONTEÚDO (LAYOUT)
+   ========================================== */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap: 30px; /* Espaço entre as colunas */
+}
+
+/* Coluna Principal (Posts) */
+main {
+    flex: 3;
+    min-width: 300px;
+}
+
+/* Barra Lateral (Sidebar) */
+aside {
+    flex: 1;
+    min-width: 280px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+/* ==========================================
+   5. ARTIGOS (POSTS)
+   ========================================== */
+article {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+article:hover {
+    transform: translateY(-2px);
+}
+
+article h2 {
+    color: #006400;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+article .meta {
+    font-size: 0.85rem;
+    color: #777777;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+article p {
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.read-more {
+    display: inline-block;
+    color: #006400;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border 0.2s ease;
+}
+
+.read-more:hover {
+    border-bottom: 2px solid #006400;
+}
+
+/* ==========================================
+   6. COMPONENTES DA BARRA LATERAL
+   ========================================== */
+aside h3 {
+    color: #111111;
+    border-left: 4px solid #ffcc00;
+    padding-left: 10px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+aside p {
+    font-size: 0.95rem;
+    color: #444444;
+    margin-bottom: 12px;
+}
+
+aside hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #eeeeee;
+}
+
+/* ==========================================
+   7. RODAPÉ (FOOTER)
+   ========================================== */
+footer {
+    background-color: #111111;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 60px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   8. RESPONSIVIDADE (MEDIA QUERIES)
+   ========================================== */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    nav a {
+        display: block;
+        border-bottom: 1px solid #222;
+        padding: 12px;
+    }
+}

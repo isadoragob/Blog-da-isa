@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog do Mundial | Tudo sobre a Copa</title>
+    <style>
+        /* ==========================================
+           1. CONFIGURAÇÕES GERAIS E RESETS
+           ========================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ==========================================
+           2. CABEÇALHO (HEADER)
+           ========================================== */
+        header {
+            background-color: #006400; /* Verde bandeira */
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #ffcc00; /* Amarelo ouro */
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* ==========================================
+           3. MENU DE NAVEGAÇÃO (NAV)
+           ========================================== */
+        nav {
+            background-color: #111111;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            display: inline-block;
+            color: #ffffff;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #ffcc00;
+            color: #111111;
+        }
+
+        /* ==========================================
+           4. ESTRUTURA DO CONTEÚDO (LAYOUT)
+           ========================================== */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 20px;
+            gap: 30px;
+        }
+
+        /* Coluna Principal (Posts) */
+        main {
+            flex: 3;
+            min-width: 300px;
+        }
+
+        /* Barra Lateral (Sidebar) */
+        aside {
+            flex: 1;
+            min-width: 280px;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+
+        /* ==========================================
+           5. ARTIGOS (POSTS)
+           ========================================== */
+        article {
+            background-color: #ffffff;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+
+        article:hover {
+            transform: translateY(-2px);
+        }
+
+        article h2 {
+            color: #006400;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        article .meta {
+            font-size: 0.85rem;
+            color: #777777;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        article p {
+            color: #555555;
+            margin-bottom: 20px;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #006400;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: border 0.2s ease;
+        }
+
+        .read-more:hover {
+            border-bottom: 2px solid #006400;
+        }
+
+        /* ==========================================
+           6. COMPONENTES DA BARRA LATERAL
+           ========================================== */
+        aside h3 {
+            color: #111111;
+            border-left: 4px solid #ffcc00;
+            padding-left: 10px;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        aside p {
+            font-size: 0.95rem;
+            color: #444444;
+            margin-bottom: 12px;
+        }
+
+        aside hr {
+            margin: 20px 0;
+            border: 0;
+            border-top: 1px solid #eeeeee;
+        }
+
+        /* ==========================================
+           7. RODAPÉ (FOOTER)
+           ========================================== */
+        footer {
+            background-color: #111111;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+           8. RESPONSIVIDADE (MEDIA QUERIES)
+           ========================================== */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            nav a {
+                display: block;
+                border-bottom: 1px solid #222;
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Blog do Mundial</h1>
+        <p>A sua dose diária de emoção, lances e histórias da Copa do Mundo!</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Notícias</a>
+        <a href="#">Tabela de Jogos</a>
+        <a href="#">História das Copas</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <div class="container">
+        <main>
+            <article>
+                <h2>Os favoritos ao título: Quem levanta a taça este ano?</h2>
+                <div class="meta">Postado em 19 de Junho de 2026 por Redação</div>
+                <p>As seleções já estão escaladas e o clima de Copa tomou conta do planeta. Analisamos os pontos fortes e fracos das principais potências mundiais que prometem brigar pelo topo do pódio. Será que teremos um campeão inédito ou o favoritismo vai se confirmar?</p>
+                <a href="#" class="read-more">Ler mais →</a>
+            </article>
+
+            <article>
+                <h2>Grandes zebras que marcaram a história dos mundiais</h2>
+                <div class="meta">Postado em 18 de Junho de 2026 por Pedro Silva</div>
+                <p>Nem só de favoritos vive o futebol. Relembre os jogos mais surpreendentes de todas as Copas, onde os times considerados "azarões" calaram os estádios e venceram os gigantes do esporte.</p>
+                <a href="#" class="read-more">Ler mais →</a>
+            </article>
+        </main>
+
+        <aside>
+            <h3>Últimos Resultados</h3>
+            <p><strong>Brasil 2 x 0 França</strong></p>
+            <p><strong>Argentina 1 x 1 Holanda</strong></p>
+            <p><strong>Japão 3 x 1 Alemanha</strong></p>
+            <hr>
+            <h3>Sobre o Blog</h3>
+            <p>Somos apaixonados por futebol e cobrimos cada detalhe do maior espetáculo da Terra com análises, curiosidades e muita emoção.</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Blog do Mundial. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const links = document.querySelectorAll("nav a");
+            const artigos = document.querySelectorAll("main article");
+
+            // 1. SISTEMA DE FILTRO DE ABAS (NAVEGAÇÃO SIMULADA)
+            links.forEach(link => {
+                link.addEventListener("click", (e) => {
+                    if (link.getAttribute("href") === "#") {
+                        e.preventDefault();
+                        
+                        links.forEach(l => {
+                            l.style.backgroundColor = "";
+                            l.style.color = "";
+                        });
+                        link.style.backgroundColor = "#ffcc00";
+                        link.style.color = "#111";
+
+                        const textoLink = link.textContent.trim();
+
+                        artigos.forEach(artigo => {
+                            const titulo = artigo.querySelector("h2").textContent.toLowerCase();
+                            
+                            if (textoLink === "Início" || textoLink === "Notícias") {
+                                artigo.style.display = "block";
+                            } else if (textoLink === "História das Copas" && !titulo.includes("zebra")) {
+                                artigo.style.display = "none";
+                            } else if (textoLink === "História das Copas" && titulo.includes("zebra")) {
+                                artigo.style.display = "block";
+                            }
+                        });
+                    }
+                });
+            });
+
+            // 2. EFEITO DE SURGIR AO ROLAR A TELA (FADE-IN)
+            artigos.forEach(artigo => {
+                artigo.style.opacity = "0";
+                artigo.style.transform = "translateY(20px)";
+                artigo.style.transition = "opacity 0.6s ease-out, transform 0.6s ease-out";
+            });
+
+            const checarScroll = () => {
+                artigos.forEach(artigo => {
+                    const posicaoArtigo = artigo.getBoundingClientRect().top;
+                    const tamanhoTela = window.innerHeight * 0.85;
+
+                    if (posicaoArtigo < tamanhoTela) {
+                        artigo.style.opacity = "1";
+                        artigo.style.transform = "translateY(0)";
+                    }
+                });
+            };
+
+            checarScroll();
+            window.addEventListener("scroll", checarScroll);
+
+            // 3. INTERAÇÃO DOS RESULTADOS DA SIDEBAR
+            const placares = document.querySelectorAll("aside p strong");
+            placares.forEach(placar => {
+                placar.style.cursor = "pointer";
+                placar.addEventListener("click", () => {
+                    alert("Fim de papo! Clique na aba 'Notícias' para ver a crônica completa do jogo.");
+                });
+            });
+        });
+    </script>
+</body>
+</html>
